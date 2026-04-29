@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>TERRA EDITOR</title>
+    <link rel="stylesheet" href="Maper.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .controls {
+            margin-bottom: 10px;
+            z-index: 100;
+        }
+        .control-group {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="controls">
+        <div class="control-group">
+            <label for="hexSize">Hex Size: <span id="hexSizeValue">30</span></label>
+            <input type="range" id="hexSize" min="5" max="100" value="30">
+        </div>
+        <div class="control-group">
+            <label for="rowNum">Rows: <span id="rowNumValue">10</span></label>
+            <input type="range" id="rowNum" min="5" max="100" value="10">
+        </div>
+        <div class="control-group">
+            <label for="colNum">Cols: <span id="colNumValue">10</span></label>
+            <input type="range" id="colNum" min="5" max="100" value="10">
+        </div>
+    </div>
+    <svg id="svg" width="2000" height="2000" preserveAspectRatio="xMinYMin" meetOrSlice="meet"></svg>
+    <script src="Maper.js"></script>
+    <script src="control.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="3D Coordinate Plane">
+    <title>3D Coordinate Plane</title>
+    <link rel="stylesheet" href="Terra.css">
+    <script src="map.js"></script>
+    <script src="layer.js"></script>
+</head>
+<body>
+    <svg id="citySvg" viewBox="0 0 1200 1200">
+        <image href="../assets/liner.svg" x="0" y="0" style="transform: scale(0.4) translate(-117%, -136%);opacity: 0.2;"></image>
+    </svg>
+    <svg id="mapSvg" viewBox="0 0 1200 1200"></svg>
+    <div id="scaleRate"><div></div></div>
+    <div id="thumbNail"></div>
+    <script src="Terra.js"></script>
+    <svg xmlns="http://www.w3.org/2000/svg" style="opacity: 0; z-index: -1">
+        <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#000;stop-opacity:0" />
+                <stop offset="50%" style="stop-color:#000;stop-opacity:0.5" />
+                <stop offset="100%" style="stop-color:#000;stop-opacity:0" />
+            </linearGradient>
+            <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#333;stop-opacity:0" />
+                <stop offset="50%" style="stop-color:#333;stop-opacity:0.5" />
+                <stop offset="100%" style="stop-color:#333;stop-opacity:0" />
+            </linearGradient>
+            <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" style="stop-color:#666;stop-opacity:0.5" />
+                <stop offset="50%" style="stop-color:#666;stop-opacity:0.5" />
+                <stop offset="100%" style="stop-color:#666;stop-opacity:0.5" />
+            </linearGradient>
+        </defs>
+    </svg>
+    <script>
+    </script>
+</body>
+</html>

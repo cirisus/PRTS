@@ -1,0 +1,405 @@
+{
+    "hex_size": 25,
+    "countries": [
+        {
+            "name_en": "Leithanien",
+            "name_cn": "莱塔尼亚",
+            "flag": "./assets/countrySvg/Leithanien.svg",
+            "fill_color": "#4B0AC201",
+            "border_color1": "#4B0AC2",
+            "border_color2": "#ffffff",
+            "paintGenesis": {
+                "q": -3,
+                "r": -3
+            },
+            "sequence": [
+                "01111",
+                "111111",
+                "111111101",
+                "11111111",
+                "111111",
+                "0011111"
+            ]
+        },
+        {
+            "name_en": "Siracusa",
+            "name_cn": "叙拉古",
+            "flag": "./assets/countrySvg/Siracusa.svg",
+            "fill_color": "#64045D01",
+            "border_color1": "#64045D",
+            "border_color2": "#70415D",
+            "paintGenesis": {
+                "q": 3,
+                "r": 0
+            },
+            "sequence": [
+                "00011",
+                "00011",
+                "0011",
+                "11"
+            ]
+        },
+        {
+            "name_en": "Victoria",
+            "name_cn": "维多利亚",
+            "flag": "./assets/countrySvg/Victoria.svg",
+            "fill_color": "#C13F2E01",
+            "border_color1": "#C13F2E",
+            "border_color2": "#FEB12D",
+            "paintGenesis": {
+                "q": -11,
+                "r": -2
+            },
+            "sequence": [
+                "00000111",
+                "00000101",
+                "0000011",
+                "000001",
+                "0000011111",
+                "110111111",
+                "00111111",
+                "00011111",
+                "0000111111",
+                "0001111111",
+                "0000110111",
+                "000011011"
+            ]
+        },
+        {
+            "name_en": "Laterano",
+            "name_cn": "拉特兰",
+            "flag": "./assets/countrySvg/Laterano.svg",
+            "fill_color": "#F29B2C01",
+            "border_color1": "#F29B2C",
+            "border_color2": "#FFD500",
+            "paintGenesis": {
+                "q": 1,
+                "r": 8
+            },
+            "sequence": [
+                "01",
+                "11"
+            ]
+        },
+        {
+            "name_en": "Iberia",
+            "name_cn": "伊比利亚",
+            "flag": "./assets/countrySvg/Iberia.svg",
+            "fill_color": "#2B883301",
+            "border_color1": "#2B8833",
+            "border_color2": "#36693E",
+            "paintGenesis": {
+                "q": -2.5,
+                "r": 13
+            },
+            "sequence": [
+                "0001",
+                "0001111",
+                "0001101",
+                "00111111",
+                "01111111",
+                "0011111",
+                "0011011",
+                "0110011",
+                "1",
+                "01",
+                "11"
+            ],
+            "exclaves": [
+                { "q": -4, "r": 17, "o": -2 },
+                { "q": -4.5, "r": 19, "o": 0 },
+                { "q": -3.5, "r": 20, "o": 0 }
+            ]
+        },
+        {
+            "name_en": "Rim Billton",
+            "name_cn": "雷姆必拓",
+            "flag": "./assets/countrySvg/Rim_Billton.svg",
+            "fill_color": "#FF6E0001",
+            "border_color1": "#FF6E00",
+            "border_color2": "#FF4500",
+            "paintGenesis": {
+                "q": 8,
+                "r": 5
+            },
+            "sequence": [
+                "1001",
+                "01001",
+                "1011",
+                "01101",
+                "1011011",
+                "001011",
+                "0001011",
+                "00000101",
+                "000001",
+                "000001"
+            ]
+        },
+        {
+            "name_en": "Siesta",
+            "name_cn": "汐斯塔",
+            "flag": "./assets/countrySvg/Siesta.svg",
+            "fill_color": "#19359201",
+            "border_color1": "#193592",
+            "border_color2": "#0FF",
+            "paintGenesis": {
+                "q": -10,
+                "r": 10
+            },
+            "sequence": [
+                "1"
+            ]
+        },
+        {
+            "name_en": "Kjerag",
+            "name_cn": "谢拉格",
+            "flag": "./assets/countrySvg/Kjerag.svg",
+            "fill_color": "#80808001",
+            "border_color1": "#808080",
+            "border_color2": "#1A1A1A",
+            "paintGenesis": {
+                "q": -12,
+                "r": -1
+            },
+            "sequence": [
+                "1",
+                "1"
+            ]
+        },
+        {
+            "name_en": "Kazdel",
+            "name_cn": "卡兹戴尔",
+            "flag": "./assets/countrySvg/Kazdel.svg",
+            "fill_color": "#0001",
+            "border_color1": "#000",
+            "border_color2": "#222",
+            "paintGenesis": {
+                "q": 11,
+                "r": -1
+            },
+            "sequence": [
+                "1"
+            ]
+        },
+        {
+            "name_en": "Kazimierz",
+            "name_cn": "卡西米尔",
+            "flag": "./assets/countrySvg/Kazimierz.svg",
+            "fill_color": "#1a4f2d01",
+            "border_color1": "#1a4f2d",
+            "border_color2": "#63ac3f",
+            "paintGenesis": {
+                "q": -10,
+                "r": -9
+            },
+            "sequence": [
+                "1111001",
+                "11111111",
+                "01111",
+                "01111",
+                "11011",
+                "10011",
+                "01"
+            ]
+        },
+        {
+            "name_en": "Minos",
+            "name_cn": "米诺斯",
+            "flag": "./assets/countrySvg/Minos.svg",
+            "fill_color": "#32b5a601",
+            "border_color1": "#32b5a6",
+            "border_color2": "#1a9794",
+            "paintGenesis": {
+                "q": -17,
+                "r": 8
+            },
+            "sequence": [
+                "01",
+                "11"
+            ]
+        },
+        {
+            "name_en": "Columbia",
+            "name_cn": "哥伦比亚",
+            "flag": "./assets/countrySvg/Columnbia.svg",
+            "fill_color": "#19359201",
+            "border_color1": "#193592",
+            "border_color2": "#76d3ff",
+            "paintGenesis": {
+                "q": -27,
+                "r": -8
+            },
+            "sequence": [
+                "0110000011",
+                "111000011111",
+                "0111111111111",
+                "001111111011",
+                "000111111011",
+                "0001111101",
+                "000011111",
+                "00001111",
+                "0000111111",
+                "000111001",
+                "0",
+                "00000001",
+                "00000001"
+            ]
+        },
+        {
+            "name_en": "Bolivar",
+            "name_cn": "玻利瓦尔",
+            "flag": "./assets/countrySvg/Bolivar.svg",
+            "fill_color": "#00993301",
+            "border_color1": "#009933",
+            "border_color2": "#a0ffbc",
+            "paintGenesis": {
+                "q": -31,
+                "r": -8
+            },
+            "sequence": [
+                "0001",
+                "0111",
+                "0011",
+                "111011",
+                "0010111",
+                "00111",
+                "00110111",
+                "0100101",
+                "00000001",
+                "0000001"
+            ]
+        },
+        {
+            "name_en": "Yan",
+            "name_cn": "炎",
+            "flag": "./assets/countrySvg/Yan.svg",
+            "fill_color": "#ff2e0f01",
+            "border_color1": "#ff2e0f",
+            "border_color2": "#ffd4bc",
+            "paintGenesis": {
+                "q": 13,
+                "r": -11
+            },
+            "sequence": [
+                "0000000000101",
+                "0010000001101",
+                "1110000010111",
+                "00011101100111",
+                "0011111111111111",
+                "01001111111111",
+                "0000111111111",
+                "0000001111111",
+                "00000111111",
+                "001011111011",
+                "00000011101",
+                "000000111",
+                "000000001"
+            ],
+            "exclaves": [
+                { "q": 10.5, "r": -9, "o": 2 }
+            ]
+        },
+        {
+            "name_en": "Higashi",
+            "name_cn": "东",
+            "flag": "./assets/countrySvg/Higashi.svg",
+            "fill_color": "#fff74c01",
+            "border_color1": "#fff74c",
+            "border_color2": "#dbbf57",
+            "paintGenesis": {
+                "q": 20,
+                "r": -15
+            },
+            "sequence": [
+                "1",
+                "0111",
+                "0111",
+                "0001",
+                "001"
+            ]
+        },
+        {
+            "name_en": "Ursus",
+            "name_cn": "乌萨斯",
+            "flag": "./assets/countrySvg/Ursus.svg",
+            "fill_color": "#8b3a3501",
+            "border_color1": "#8b3a35",
+            "border_color2": "#c13f2e",
+            "paintGenesis": {
+                "q": -12,
+                "r": -19
+            },
+            "sequence": [
+                "0000000000000000000001",
+                "000000000000000000000111000111",
+                "000000000000000000000011111111",
+                "00000000000000011000101111111",
+                "000000000010000110111111111",
+                "0000000000010001111011111111",
+                "01010000011000011111111111",
+                "11111111111110010111111111",
+                "011111111011111111111111",
+                "0001111111111111111101101",
+                "0000001101111110111001",
+                "000000000011111001",
+                "0000000100111001001",
+                "00000001000010110011",
+                "0000000000011",
+                "00000000000001"
+            ]
+        },
+        {
+            "name_en": "Sami",
+            "name_cn": "萨米",
+            "flag": "./assets/countrySvg/Sami.svg",
+            "fill_color": "#3366cc01",
+            "border_color1": "#3366cc",
+            "border_color2": "#66caff",
+            "paintGenesis": {
+                "q": -14,
+                "r": -17
+            },
+            "sequence": [
+                "01",
+                "0111",
+                "0101",
+                "1111",
+                "01"
+            ]
+        },
+        {
+            "name_en": "Sargon",
+            "name_cn": "萨尔贡",
+            "flag": "./assets/countrySvg/Sargon.svg",
+            "fill_color": "#7714a301",
+            "border_color1": "#7714a3",
+            "border_color2": "#9e2160",
+            "paintGenesis": {
+                "q": -31.5,
+                "r": 7
+            },
+            "sequence": [
+                "001101001",
+                "000111111",
+                "0000011011",
+                "00000101011",
+                "0011000101110001",
+                "00100011111110000101",
+                "11110111110110000001",
+                "001000011111101011",
+                "000010110111010110011",
+                "0000000011100111101111",
+                "00000110111001111010111",
+                "00000000111000000010111",
+                "00000000101110000001",
+                "0000000001011",
+                "0000000001"
+            ],
+
+            "exclaves": [
+                { "q": -30.5, "r": 6, "o": 0 },
+                { "q": -33, "r": 9, "o": -1 }
+            ]
+        }
+    ]
+}

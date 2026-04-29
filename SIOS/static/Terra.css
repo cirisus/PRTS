@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@900&display=swap');
+@font-face {
+    font-family: 'PRTS_Pro';
+    font-weight: bold;
+    font-style: normal;
+
+    src: url('../assets/fonts/Novecento\ Wide\ Bold.otf') format('opentype');
+}
+@keyframes map_BgIn {
+    0% {background-color: transparent;}
+    100% {background-color: var(--highlight);}
+}
+body {
+    touch-action: none;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    margin: 0;
+    display: contents;
+}
+#citySvg {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform-style: preserve-3d;
+
+    --scale: 1.2;
+    --rotateX: .5deg;
+    --perspective: 120px;
+
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX)) scale(var(--scale));
+    transform: matrix3d(
+        var(--scale), 0, 0, 0,
+        0, var(--scale) * cos(var(--rotateX)), var(--scale) * sin(var(--rotateX)), 0,
+        0, -(var(--scale)) * sin(var(--rotateX)), var(--scale) * cos(var(--rotateX)), -1/var(--perspective),
+        0, 0, 0, 1
+    );
+}
+#mapSvg {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    --perspective: 120px;
+    --rotateX: .5deg;
+    --posX: center;
+    --posY: center;
+
+    transform-style: preserve-3d;
+
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX)) scale(1.2);
+    animation: map_BgIn 2s linear forwards;
+    > g {
+        --clipPath: polygon(0 0, 0 0, 0 100%, 0% 100%);
+        --color: transparent;
+        transform-origin: center center;
+        transition: transform 1s;
+        > rect {
+            clip-path: var(--clipPath);
+            transition: clip-path .3s;
+        }
+        > .title_EN {
+            fill: var(--color) !important;
+            filter: blur(var(--blur));
+            transition: fill .2s;
+        }
+    }
+}
+g.level1 {
+    --color: transparent;
+    --blur: 1px;
+    --clipPath: polygon(0 0, 0 0, 0 100%, 0% 100%);
+}
+:is(g.level2, g.level3) {
+    --color: #fff !important;
+    --blur: 0;
+    --clipPath: polygon(0 0, 100% 0, 100% 100%, 0% 100%) !important;
+}
+.countryLogo, .title_EN, .title_CN {
+    z-index: 1000;
+}
+.countryLogo {
+    width: 150px;
+    height: 150px;
+}
+
+.title_CN {
+    font-size: 2rem;
+    font-family: 'Noto Serif SC', serif;
+}
+.title_EN {
+    font-size: 1.1rem;
+    font-family: 'PRTS_Pro';
+    letter-spacing: -.5px;
+    transform: translateX(2px);
+}
+#chessboard {
+    display: none !important;
+
+}
+#scaleRate {
+    --progress: 0.25;
+    display: flex;
+    position: fixed;
+    top: 50%;
+    right: 2rem;
+    transform: translateY(-50%);
+    height: 10rem;
+    width: .75rem;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    border-radius: 4px;
+    border: 2px solid #a9cad8;
+    box-shadow: 0 0 4px #a0c5d3;
+    padding: 2px;
+    backdrop-filter: blur(4px) brightness(1.5);
+    -webkit-backdrop-filter: blur(4px) brightness(1.5);
+    > div {
+        height: 100%;
+        width: 100%;
+        border-radius: 2px;
+        background-color: #90bdce;
+        box-shadow: 0 0 2px 0px #0b739a;
+        transform: scaleY(var(--progress));
+        transform-origin: bottom;
+        transition: transform .1s;
+        cursor: pointer;
+    }
+
+}
+#thumbNail {
+    --border-width: 4px;
+    display: flex;
+    position: fixed;
+    bottom: calc(2rem + var(--border-width));
+    right: calc(2rem + var(--border-width));
+    border: var(--border-width) solid;
+    box-sizing: border-box;
+    > div {
+        border: var(--border-width) solid #ffd000;
+        border-image: repeating-linear-gradient(
+            45deg,
+            #ffd000,
+            #ffd000 2px,
+            transparent 2px,
+            transparent 4px
+        );
+        border-image-slice: 4;
+        position: absolute;
+        box-sizing: inherit;
+        &::before, &::after {
+            content: '';
+            position: absolute;
+            top: calc(var(--border-width) * -2);
+            left: calc(var(--border-width) * -2);
+            width: calc(100% + var(--border-width) * 2);
+            height: calc(100% + var(--border-width) * 2);
+            border: var(--border-width) solid #333;
+            border-image: linear-gradient(45deg, #333 10%, transparent 10%, transparent 90%, #333 90%, #333 90%);
+            border-image-slice: 1;
+            border-image-outset: 0;
+        }
+        &::after {
+            border-image: linear-gradient(-45deg, #333 10%, transparent 10%, transparent 90%, #333 90%, #333 90%);
+            border-image-slice: 1;
+            border-image-outset: 0;
+        }
+    }
+}
+.line {
+    display: flex;
+    justify-content: center;
+}
+.square {
+    width: 3rem;
+    height: 3rem;
+    box-sizing: border-box;
+    border: 3px dashed #999;
+    margin: 0 2px;
+}
